@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    image: architect-assistant
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434/v1
+      LANGFUSE_BASE_URL: http://host.docker.internal:3000/v1
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped

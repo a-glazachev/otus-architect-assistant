@@ -1,0 +1,13 @@
+[project]
+name = "architect-assistant"
+version = "1.0.0"
+requires-python = "==3.14.7"
+dependencies = [
+    "langchain>=1.4.6",
+    "langgraph>=1.2.16",
+    "langfuse>=5.0.3",
+    "gradio>=6.32.0",
+    "python-pptx>=1.0.2",
+    "langchain-openai>=1.8.5",
+    "python-gitlab>=9.0.1",
+]
